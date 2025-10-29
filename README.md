@@ -72,9 +72,6 @@ You need to run the web app before the tests can run:
 ```bash
 cd webapp
 
-# Use Python (simple way)
-python3 -m http.server 3000
-
 # Or use Node
 npx http-server -p 3000
 ```
@@ -134,19 +131,3 @@ npm run test:report
 5. Tests across different browsers
 6. Mobile testing for responsive design
 
-## Fixing Common Issues
-
-### "Connection Refused" Errors
-- Make sure the web app is running on port 3000
-- Check that port 3000 isn't being used by something else
-
-### Tests Are Flaky
-- Increase timeout in `playwright.config.js`
-- Try using element waits instead of fixed timeouts
-- Check if the web app has timing issues
-
-### Browser Won't Install
-```bash
-npx playwright install chromium
-npx playwright install firefox
-```
